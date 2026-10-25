@@ -3,6 +3,14 @@
 OCE runs in two ways: as a **FeedBack plugin** (recommended, needed for Playtest) or
 **standalone** in your browser.
 
+## Which Python?
+
+- **As a FeedBack plugin:** nothing to install. OCE runs on FeedBack's own Python
+  (FeedBack Desktop bundles Python 3.12; the Docker image uses 3.12).
+- **Standalone:** Python 3.11 or newer. 3.12 or 3.13 is the safe choice: OCE is tested on
+  3.13. On Windows, tick **Add python.exe to PATH** in the Python installer, because
+  `launch.cmd` runs plain `python`.
+
 ## As a FeedBack plugin
 
 1. Clone the repository somewhere outside FeedBack:
@@ -28,7 +36,7 @@ In FeedBack, **My Library** card menus also get **Open in Chart Editor**.
 
 ## Standalone
 
-Needs Python 3 with `fastapi`, `uvicorn`, `python-multipart`, `PyYAML` and
+Needs Python 3.11 or newer (see above) with `fastapi`, `uvicorn`, `python-multipart`, `PyYAML` and
 `jsonschema>=4.18,<5`:
 
 ```
