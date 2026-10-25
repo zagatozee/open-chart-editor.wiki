@@ -23,6 +23,9 @@ about them.
 
    The defaults are standard tunings. Set the tuning your recording actually uses.
 
+To clone, lock, hide, delete or combine arrangements, see
+[Managing arrangements](Arrangements).
+
 ## Enter notes
 
 - Put the cursor on a string with the arrow keys, then type the fret: 0-9, numpad for

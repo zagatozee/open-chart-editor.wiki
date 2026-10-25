@@ -28,6 +28,7 @@ finished release.
 
 - [Installing and running](Installing-and-Running)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Managing arrangements: clone, lock, hide, delete, combine](Arrangements)
 - [Guitar and bass authoring](Guitar-and-Bass-Authoring)
 - [Extended-range authoring: 5/6-string bass, 7/8-string guitar](Extended-Range-Authoring)
 - [Piano authoring](Piano-Authoring)

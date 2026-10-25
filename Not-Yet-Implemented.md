@@ -67,6 +67,7 @@ come:
 | **Keys chord panel** | Piano chords are named by pitch, but there is no piano-specific chord panel (voicings without frets) yet |
 | **Lyrics over the chart** | Lyrics are synced in the [Lyrics](Lyrics) tab; there is no toggle to show them over the Tab view's roll or highway yet |
 | **Standard notation** | The stave view is a viewer with simple editing. Score-only parts imported from MusicXML stay read-only; there is no full notation editor |
+| **Combining arrangements** | Works on single-level charts only (combine, then generate levels). Tone change placement is a fixed rule; anchors come from each part and may need Repair anchor coverage. Overlap bands are not drawn in the bottom-keyboard piano/drum view |
 | **Difficulty generation** | OCE's own thinning method, not the game's algorithm. Review generated levels |
 | **Auto alignment at import** | Heuristic, with a confidence score. Expect to correct the beat map by ear |
 | **Custom drum pieces** | Kept and editable, but FeedBack's drum highway skips them, so they block a playtest |

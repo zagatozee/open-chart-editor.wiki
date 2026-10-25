@@ -13,6 +13,9 @@ source files and the embedded audio. Save one alongside any export.
 Every other target also writes the full editable master (`editable.oce.json`) into its
 output. So a part a target cannot use is never lost; it is simply not playable there.
 
+**Hidden** arrangements (Arrangement > Hide) are never written to a build or playtest;
+they stay in the editable master. See [Managing arrangements](Arrangements#hide).
+
 ## Delivery
 
 FeedPak, loose folder, DLC Builder project and Rocksmith+ folder can be delivered as a

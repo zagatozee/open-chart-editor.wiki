@@ -60,6 +60,10 @@ installed, an import can also add **ML suggestion** versions of each part (ancho
 fingering, techniques, piano hands) to compare against the original part. Every
 auto-alignment reports its own confidence; listen through the result.
 
+Guitar Pro often puts one guitarist's acoustic, rhythm, solo and effect sections on
+separate tracks. After importing, **Arrangement > Combine arrangements…** turns them into
+one chart with tone changes; see [Managing arrangements](Arrangements#combine).
+
 If a project was imported before its beat map was right, **Tempo > Restore score tempo
 map** puts the score's own map back.
 

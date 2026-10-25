@@ -4,6 +4,7 @@
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 
 **Authoring**
+- [Managing arrangements](Arrangements)
 - [Guitar and bass](Guitar-and-Bass-Authoring)
 - [5/6-string bass, 7/8-string guitar](Extended-Range-Authoring)
 - [Piano](Piano-Authoring)
