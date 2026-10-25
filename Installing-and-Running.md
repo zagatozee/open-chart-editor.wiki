@@ -1,0 +1,57 @@
+# Installing and running
+
+OCE runs in two ways: as a **FeedBack plugin** (recommended, needed for Playtest) or
+**standalone** in your browser.
+
+## As a FeedBack plugin
+
+1. Clone the repository somewhere outside FeedBack:
+   `git clone https://github.com/zagatozee/open-chart-editor.git`
+2. Preview the install. Nothing is written yet:
+   ```
+   python tools/install-local.py --destination <FeedBack>/plugins/open_chart_editor
+   ```
+   It lists every file it would copy and prints a `sourceDigest`.
+3. Install, passing that digest back:
+   ```
+   python tools/install-local.py --destination <FeedBack>/plugins/open_chart_editor --apply --expect-source-digest <digest>
+   ```
+   For FeedBack Desktop, the plugins folder is `%APPDATA%\feedback-desktop\plugins`.
+4. Restart FeedBack. OCE appears in the navigation as **Chart Editor**. FeedBack installs
+   the one Python dependency (`jsonschema`) from `requirements.txt` for you.
+
+The installer copies only the runtime files (no tests, research or git data) and keeps a
+backup of anything it replaces. Re-run it after each update; a second dry run should show
+every file as `unchanged`.
+
+In FeedBack, **My Library** card menus also get **Open in Chart Editor**.
+
+## Standalone
+
+Needs Python 3 with `fastapi`, `uvicorn`, `python-multipart`, `PyYAML` and
+`jsonschema>=4.18,<5`:
+
+```
+pip install fastapi uvicorn python-multipart pyyaml "jsonschema>=4.18,<5"
+```
+
+Then double-click `launch.cmd` (Windows) or run `python dev_server.py`, and open the
+address it prints (http://127.0.0.1:8766). Playtest is not available standalone.
+
+## Optional tools
+
+OCE works without these, but some features need them. Nothing is downloaded for you.
+
+| Tool | Used for |
+|---|---|
+| [FFmpeg](https://ffmpeg.org/) on the `PATH` | Previewing audio your browser cannot play; making the OGG/WAV stem a FeedPak needs; the MP3 a loose folder needs; the PCM WAV a DLC Builder project needs |
+| [vgmstream](https://vgmstream.org/) (`vgmstream-cli`) | Playing Wwise `.wem` audio, such as Rocksmith+ `audio.wem` |
+| FeedBack core (`lib/`) next to OCE, or `OCE_FEEDBACK_LIB` set to it | Guitar Pro 3-8 import (OCE uses FeedBack's Guitar Pro converter) |
+| A local gp-to-feedpak checkout (`GP_TO_FEEDPAK`) | Optional auto-alignment of an imported score to the song audio, and ML suggestion versions of parts |
+
+## Settings that persist
+
+Panel sizes, zoom, snap, fret display, the stave's light/dark paper, listening
+preferences and the mixer are remembered in your browser profile, separately from songs.
+The **Recent** list on the Welcome screen keeps up to 12 recently opened files in
+browser storage.

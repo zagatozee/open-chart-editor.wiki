@@ -1,0 +1,79 @@
+# What isn't implemented yet
+
+OCE is at version 0.11 and is still in progress. This page lists what is missing, and
+what works but needs more testing before you rely on it. The repository's
+`feature-coverage.json` has the detailed record.
+
+## Tones
+
+**This is the biggest gap.**
+
+What works now:
+
+- The **Tones** view edits Rocksmith-style tone definitions (amp, cabinet, pedals,
+  racks) and the times each tone switches in. These pass through to FeedPak, loose
+  folders and DLC Builder projects unchanged.
+- Browser audition is OCE's own rough approximation:
+  - the amp EQ;
+  - 84 of the 100 pedal and rack types. The other 16, including all five pitch
+    shifters, are bypassed and marked on their gear cards.
+
+  It is not the game's sound and does not claim to be.
+
+Not implemented:
+
+- **Choosing a tone for FeedBack's tone plugins.** You cannot yet attach any of these
+  to a tone in OCE:
+  - an AmpliTube 5 preset;
+  - a NAM capture (with or without a cabinet IR);
+  - a Tone3000 tone.
+
+  The FeedPak format has a place for these (`rigs.json`). OCE keeps a `rigs.json` it
+  finds, but cannot author one, and FeedBack's NAM plugin does not read packs yet.
+- **Workaround for AmpliTube 5 today:** in a loose folder or a `.feedpak` folder, put
+  presets at `at5/max/<tone name>.at5p` (or `at5/free/`) beside the chart.
+  FeedBack's AmpliTube 5 plugin finds them by tone name. The Tone3000 plugin can also
+  find matches from the Rocksmith-style gear data at play time.
+- **Hearing real Rocksmith 2014 tones in the editor.** The game renders tones through a
+  proprietary audio engine, so exact replication is unlikely. This is a long-term wish,
+  not a plan.
+
+## Deeper work still needed
+
+| Area | Status |
+|---|---|
+| **Seven-string Rocksmith 2014 (RS7X)** | OCE writes RS7X sources, but stock DLC Builder cannot build them. It needs an RS7X-aware builder (rs7string's `rs7chart` is not published yet), or RS7X support added to DLC Builder. Untested in game |
+| **8-string guitar, 5/6-string bass for Rocksmith 2014** | Not exported: the game and RS7X 1.0 don't support them |
+| **Extended parts, drums and typed data in loose folders** | Written, but FeedBack needs a host adapter that is not merged yet to play them. Use FeedPak for now |
+| **6-string bass in FeedBack** | FeedBack has conflicting tuning conventions for it; display and grading of the extra range are unverified |
+| **Rocksmith+ output** | New charts are written in Rocksmith+ format and play in FeedBack. Whether Rocksmith+ accepts them (for example, if `metadata.json` needs a new row) is untested |
+| **Rocksmith+ Workshop `.rsw`** | Read-only. Writing `.rsw` needs the file's checksum, which is not yet understood |
+| **In-game proof** | No export has been tested in Rocksmith 2014 or Rocksmith+. Review DLC Builder builds before sharing |
+| **Keys chord panel** | Piano chords are named by pitch, but there is no piano-specific chord panel (voicings without frets) yet |
+| **Lyrics in the timeline** | Lyrics are edited in the Vocals view; there is no toggle to show them over the roll/highway yet |
+| **Standard notation** | The stave view is a viewer with simple editing. Score-only parts imported from MusicXML stay read-only; there is no full notation editor |
+| **Difficulty generation** | OCE's own thinning method, not the game's algorithm. Review generated levels |
+| **Auto alignment at import** | Heuristic, with a confidence score. Expect to correct the beat map by ear |
+| **Custom drum pieces** | Kept and editable, but FeedBack's drum highway skips them, so they block a playtest |
+| **Vocal playtest** | Needs a separately installed Vocal Highway provider |
+
+## Works, but needs real-world testing
+
+- **MIDI hardware:** recording and audition are tested with simulated devices only.
+  Physical keyboards, pedals and drum kits are unverified.
+- **Live instrument input:** latency and sound with real interfaces are unverified.
+- **Preview audio:** slowed-down preview can smear transients (Fast mode) or add pre-echo
+  (Spectral mode). The source audio itself is never changed.
+- **Large songs:** tested with a 30,000-event, ten-minute chart. Frame rate depends on your
+  machine.
+- **Sustain editing rules, chord zone fitting and finger inheritance** are OCE's own
+  policies. They are not exact copies of any official tool's behaviour.
+
+## Reporting problems
+
+Open an issue on the repository with:
+
+- the OCE version;
+- what you did, what you expected and what happened;
+- the source file type;
+- the text from the Errors panel, if any.
