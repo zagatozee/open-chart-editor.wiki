@@ -63,11 +63,12 @@ come:
 | **Extended parts, drums and typed data in loose folders** | Written, but FeedBack needs a host adapter that is not merged yet to play them. Use FeedPak for now |
 | **6-string bass in FeedBack** | FeedBack has conflicting tuning conventions for it; display and grading of the extra range are unverified |
 | **Rocksmith+ output** | New charts are written in Rocksmith+ format and play in FeedBack. Whether Rocksmith+ accepts them (for example, if `metadata.json` needs a new row) is untested |
-| **Rocksmith+ Workshop `.rsw`** | Read-only. Writing `.rsw` needs the file's checksum, which is not yet understood |
+| **Rocksmith+ Workshop `.rsw`** | Read-only. The file layout and its checksum are now known, so saving back is possible but not built yet. Not yet confirmed against an R+ server chart: **tap**, **natural harmonic**, **ignore**, **right-hand fingers**, the **hide chord name** setting, **slap/pop** (no flag found yet) and **bass** arrangements (tuning order, Bass/Alt Bass). These open as described but may be wrong; check them in the editor |
 | **In-game proof** | No export has been tested in Rocksmith 2014 or Rocksmith+. Review DLC Builder builds before sharing |
 | **Keys chord panel** | Piano chords are named by pitch, but there is no piano-specific chord panel (voicings without frets) yet |
 | **Lyrics over the chart** | Lyrics are synced in the [Lyrics](Lyrics) tab; there is no toggle to show them over the Tab view's roll or highway yet |
-| **Standard notation** | The stave view is a viewer with simple editing. Score-only parts imported from MusicXML stay read-only; there is no full notation editor |
+| **Standard notation** | The stave view is a viewer with simple editing; there is no full notation editor. Editing a keys part that has a notation file detaches that notation (OCE asks first); regenerating the notation from the edited chart is planned |
+| **Bottom panel** | The Mixer / Stave / History / Scratch / Errors panel can be resized but not hidden. A hide/show toggle is a required addition |
 | **Combining arrangements** | Works on single-level charts only (combine, then generate levels). Tone change placement is a fixed rule; anchors come from each part and may need Repair anchor coverage. Overlap bands are not drawn in the bottom-keyboard piano/drum view |
 | **Difficulty generation** | OCE's own thinning method, not the game's algorithm. Review generated levels |
 | **Auto alignment at import** | Heuristic, with a confidence score. Expect to correct the beat map by ear |

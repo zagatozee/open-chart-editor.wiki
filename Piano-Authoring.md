@@ -42,6 +42,27 @@ The sustain pedal extends released notes. **Audition MIDI** lets you play throug
 editor's guide sound without recording. Recording has only been tested with simulated
 devices, not real hardware.
 
+## Parts with written notation (FeedPak)
+
+A FeedPak keys part can carry a notation file (standard notation) that FeedBack's Staff
+View, Keys 3D and lessons use.
+
+- **Notation-only parts** open as editable keys parts. With FeedBack core next to OCE, the
+  notes are built with FeedBack's own rule, so they match what FeedBack plays. Saved
+  unedited, the part stays notation-only. Without FeedBack core it stays read-only.
+- **Hands** missing from the notes are filled in from the notation's right-hand and
+  left-hand staves. A hand you set is never changed.
+- **The key signature** comes from the notation, or from MusicXML or an R+ chart, and the
+  stave uses it instead of guessing.
+- **The instrument type** (piano, organ, …) is kept when saving.
+- **Changing only the beat map** keeps the notation: if the notes moved with the beats,
+  the notation file is re-timed to match. **Editing notes** detaches the notation, because
+  it no longer matches; OCE asks before saving and lists what the part will lose.
+- **Lessons** in the pack are checked, and OCE warns before a save changes what a lesson
+  judges.
+- **Playtest** keeps the notation link for an unedited part. FeedBack then uses whichever
+  keys renderer you have chosen in its settings.
+
 ## Importing piano parts
 
 MIDI, MusicXML and Guitar Pro tracks import as piano-roll parts. A Guitar Pro guitar

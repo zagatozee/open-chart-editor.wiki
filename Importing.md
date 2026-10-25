@@ -38,7 +38,7 @@ There are three ways to bring material in:
 | GoPlayAlong sync files (.gpa) that come with a score | OCE asks whether to use the sync's beat map, which is timed to the song audio, or keep the existing one |
 | FeedBack loose song folders | Flat XML/audio/art folders, and folders OCE wrote (read back in full from their editable master) |
 | Rocksmith+ song folders | `Official_*.xml` charts (guitar, bass and keyboard), `metadata.json`, lyrics and `audio.wem` (needs vgmstream to play). Opened through **Open song folder** |
-| Rocksmith+ Workshop projects (`.rsw`) | **Read-only**: notes, chords, techniques, tempo, sections and phrases come in as a new project. OCE cannot write `.rsw` files |
+| Rocksmith+ Workshop projects (`.rsw`) | **Read-only**, formats 21, 22 and 23. Each arrangement opens with its type (Lead, Alt Lead, Rhythm, Alt Rhythm, Bass, Alt Bass), tuning, capo and cent offset, plus notes, chords, techniques, hand shapes (including arpeggios and hidden names), tempo, sections, phrases and tones. R+ Workshop's scratch pad opens as the part's scratch track. Checked against six projects whose R+ server charts are available: every note, chord and beat matches. A few techniques are not confirmed yet; see [What isn't implemented yet](Not-Yet-Implemented#deeper-work-still-needed). OCE cannot write `.rsw` files yet |
 
 Audio: anything your browser plays. Other formats can be previewed through FFmpeg, and
 Wwise `.wem` through vgmstream. The original audio bytes are always kept.

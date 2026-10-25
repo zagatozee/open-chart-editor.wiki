@@ -38,7 +38,13 @@ folder.
 - **Phrases:** every note must sit inside a phrase at every difficulty level. If one
   doesn't, the export names the uncovered events and writes nothing. Add or move a
   phrase marker to fix it.
-- **Kept as they are:** files and fields OCE does not understand.
+- **Kept as they are:** files and fields OCE does not understand. A pack without a year or
+  album is saved without them.
+- **Before saving:** if a part would lose its link to its written notation, or a lesson in
+  the pack would be affected, OCE lists what changes and asks you to confirm. See
+  [Parts with written notation](Piano-Authoring#parts-with-written-notation-feedpak).
+- **Keys parts** keep their instrument type (piano, organ, …) and are saved without the
+  guitar-only tuning, capo and string fields.
 
 ### FeedBack loose song folder
 
