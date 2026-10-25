@@ -97,8 +97,8 @@ menu item to see what it does.
 **Move notes with beats** (a checkbox in the Tempo view) decides whether notes follow
 most of these changes. Leave it off when you are lining the beat map up with the audio
 and the notes are already in the right place in time; turn it on to keep notes on the
-same bar and beat while you change the tempo. **Accept suggested map**, **Add beat** and
-**Remove beat** never move notes; a GoPlayAlong beat map always does.
+same bar and beat while you change the tempo. **Add beat** and **Remove beat** never move
+notes; a GoPlayAlong beat map always does.
 
 ## Opening from FeedBack
 
