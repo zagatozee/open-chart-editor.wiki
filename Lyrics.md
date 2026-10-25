@@ -3,6 +3,8 @@
 The **Lyrics** tab (beside Tab, Tempo and Tones) is where you write lyrics and sync them to
 the song. Lyrics can be in any language or script.
 
+![The Lyrics tab: Space bar mode, the karaoke line, the lyric sheet and the tap controls](images/lyrics.png)
+
 ## The lyric sheet
 
 Type or paste the lyrics into the sheet:

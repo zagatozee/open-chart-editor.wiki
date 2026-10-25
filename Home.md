@@ -10,6 +10,8 @@ OCE is a work in progress (version 0.11). Read
 [What isn't implemented yet](Not-Yet-Implemented) before you rely on it for a
 finished release.
 
+![The editor: a six-string lead guitar part on the tab highway, with the beat map, sections and anchors above it and the Error Finder below](images/tab-view.png)
+
 ## What it does
 
 - **Edit charts** on a timeline that follows a beat map you align to the song audio.

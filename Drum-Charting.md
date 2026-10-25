@@ -3,6 +3,8 @@
 Drum parts use a grid with one lane per kit piece. Like the piano roll, the **⟳** button
 switches between lanes on the left and a falling-notes view.
 
+![A drum part: kick, snare and closed hi-hat, with a crash on the first beat](images/drums.png)
+
 ## Kit pieces
 
 OCE has 18 standard pieces:
@@ -29,6 +31,10 @@ limits below.
 - **Ctrl+L** selects every hit on the same piece.
 - Simultaneous hits can be grouped like chords, and the drum view never shows guitar
   chord names.
+
+**View > Stave** shows the kit on a percussion stave:
+
+![The stave panel for a drum part](images/stave-drums.png)
 
 ## Listening
 

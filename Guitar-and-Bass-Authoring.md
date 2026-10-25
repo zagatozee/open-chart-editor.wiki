@@ -9,8 +9,9 @@ about them.
 1. **Get audio and a beat map.** Open a song, or start with **File > New project** and
    **File > Import audio**. Then go to the **Tempo** view and line the beats up with the
    waveform. You can drag beat markers, tap the tempo, or import a beat map. The Tempo
-   menu also has transient detection, alignment to transients, tempo ramps, constant
-   tempo and time signatures. Automatic suggestions are guesses; check them by ear.
+   menu also has Auto generate beat map, Align beats to transients, tempo ramps,
+   Constant BPM and time signatures (see [the beat map](Importing#the-beat-map-tempo-menu)).
+   Automatic suggestions are guesses; check them by ear.
 2. **Add the part** with the **+** arrangement button: choose guitar or bass.
 3. **Settings inspector** (Ctrl+3) sets:
    - name and instrument label;
@@ -88,6 +89,8 @@ FeedBack's tone plugins is the biggest open item.
   or editor conventions), then click a finding to jump to it.
 - **View > Stave** shows the part on a standard-notation stave, synced to the timeline.
   It uses your tuning, and simple edits made there go into the normal undo history.
+
+  ![The stave panel under a guitar part in E♭ tuning](images/stave-guitar.png)
 - **Playtest** (FeedBack plugin only) builds a temporary preview pack and plays the
   arrangement in FeedBack, from the start, from the cursor, or over the selected loop.
   **Remove generated preview build** deletes it again.

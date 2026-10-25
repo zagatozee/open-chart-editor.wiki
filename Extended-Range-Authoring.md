@@ -4,6 +4,8 @@ Guitar and bass can each have any string count from 4 to 8. Editing works exactl
 [Guitar and bass authoring](Guitar-and-Bass-Authoring). This page covers what changes
 with the string count.
 
+![A seven-string guitar part: the low B is the bottom lane](images/seven-string.png)
+
 ## Default layouts
 
 String 0 is always the lowest string. The defaults are standard tunings; set the tuning
@@ -28,6 +30,8 @@ difficulty level, rather than throwing them away. Move or delete those notes fir
 
 Chord diagrams, the chord editor, Shift > Move up/down one string and the stave all
 follow the string count.
+
+![The stave for a five-string bass](images/stave-5-string-bass.png)
 
 ## What each target supports
 
@@ -85,6 +89,13 @@ RS7X-aware builder (rs7string's own `rs7chart` is announced but not yet publishe
 Players need the rs7string mod. OCE does not compile game files or build packages itself.
 
 FeedPak and loose folders do not use RS7X. They have their own extended-range format.
+
+Opening seven- and eight-string XML works the other way round: OCE reads it in the RS7X
+order and puts the low strings back at the bottom. That includes OCE's own RS7X export and
+Editor on Fire version 8 files. XML written by FeedBack's Guitar Pro converter (marked with
+a `stringCount` on its tuning) keeps FeedBack's lowest-first order. Editor on Fire's
+extended-string output may change as it adds eight-string support; if an extra string
+lands on the wrong lane, report which tool and version wrote the file.
 
 8-string guitar and 5/6-string bass are not exported for Rocksmith 2014. RS7X 1.0 does
 not cover them for players yet.

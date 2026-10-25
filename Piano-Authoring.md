@@ -4,6 +4,8 @@ Piano (keys) parts use a piano roll: one lane per MIDI pitch, time running along
 timeline. Other pitched instruments (organ, synth, strings and so on) use the same piano
 roll.
 
+![A piano part in the roll: right-hand chords above, a left-hand bass line below](images/piano-roll.png)
+
 ## The roll
 
 - The roll always shows at least the 88 piano keys (A0 to C8). Notes outside that range
@@ -53,6 +55,8 @@ not match the audio.
 arrow keys and the length buttons make simple edits there. The key signature is guessed
 from the notes and falls back to C when there are fewer than 16. It is a viewing and
 quick-edit aid, not a full notation editor.
+
+![The stave panel for a piano part](images/stave-piano.png)
 
 ## Where it can go
 

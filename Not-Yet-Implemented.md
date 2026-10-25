@@ -58,6 +58,7 @@ come:
 | Area | Status |
 |---|---|
 | **Seven-string Rocksmith 2014 (RS7X)** | OCE writes RS7X sources, but stock DLC Builder cannot build them. It needs an RS7X-aware builder (rs7string's `rs7chart` is not published yet), or RS7X support added to DLC Builder. Untested in game |
+| **Editor on Fire extended-string XML** | EOF's version 8 XML opens; seven- and eight-string files are read in the RS7X string order. EOF is expected to add eight-string support, which may need revisiting |
 | **8-string guitar, 5/6-string bass for Rocksmith 2014** | Not exported: the game and RS7X 1.0 don't support them |
 | **Extended parts, drums and typed data in loose folders** | Written, but FeedBack needs a host adapter that is not merged yet to play them. Use FeedPak for now |
 | **6-string bass in FeedBack** | FeedBack has conflicting tuning conventions for it; display and grading of the extra range are unverified |

@@ -71,6 +71,8 @@ files is not tested.
 
 ### DLC Builder project (Rocksmith 2014)
 
+![Save As with the DLC Builder project chosen: guitar parts ticked, piano and drums not available](images/save-as.png)
+
 A project folder that opens directly in [DLC Builder](https://github.com/iminashi/Rocksmith2014.NET),
 which builds the actual package. OCE does not build packages.
 

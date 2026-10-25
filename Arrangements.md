@@ -65,6 +65,8 @@ playable chart, with a tone per part and a tone change wherever the playing part
    every overlap.
 5. **Combine** builds the new arrangement and selects it.
 
+![The Combine dialog with four parts, their tone names and two overlaps](images/combine-dialog.png)
+
 What the combined chart contains:
 
 - The notes and chords that were kept, with new IDs. Identical chord shapes are merged.
@@ -79,6 +81,8 @@ What the combined chart contains:
 Every overlap stays **highlighted** on the timeline (amber for different notes, grey for
 identical ones) and is listed in the **Error Finder** with what was kept, so you can go
 through them. **Arrangement > Clear overlap highlights** removes them when you are done.
+
+![The combined chart: a tone change in the Tones lane, a grey band over an identical overlap, and both overlaps in the Error Finder](images/combined.png)
 
 Requirements and limits:
 

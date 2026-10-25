@@ -31,11 +31,11 @@ There are three ways to bring material in:
 |---|---|
 | FeedPak (`.feedpak` file or folder) | Every field, including stems, lyrics, tones and unknown files, which are kept as they are |
 | OCE project (`.json`) | Everything. Projects saved before the rename to OCE still open |
-| Rocksmith 2014 arrangement XML (v7) and vocal XML | Guitar and bass charts, lyrics |
+| Rocksmith 2014 arrangement XML and vocal XML | Guitar and bass charts, lyrics. Version 7 files, and the version 8 files that Editor on Fire (EOF) writes. EOF files are kept as EOF wrote them when saved back out. Seven- and eight-string guitar XML is read in the RS7X string order (strings 0-5 are low E to high e, 6 is the low B, 7 the low F#); see [Extended-range authoring](Extended-Range-Authoring) |
 | MIDI (format 0 and 1) | Each track/channel becomes a part: channel 10 is drums, everything else piano roll. Program changes pick an approximate guide sound. Format 2 and SMPTE timing are refused |
 | MusicXML (`.musicxml`, `.xml`) and compressed `.mxl` | Part-wise scores with several parts. Numeric dynamics become velocities; tempo marks affect the beat map. Ornaments and navigation it cannot play are refused or listed. Notation it cannot turn into a chart is kept as a read-only part |
 | Guitar Pro 3-8 (`.gp3` `.gp4` `.gp5` `.gpx` `.gp`) | Needs FeedBack core next to OCE (it uses FeedBack's Guitar Pro converter). Chord shapes are named from their sound. Capo is read from the track or staff. Guitar tracks past fret 24 import as piano-roll parts with a warning |
-| Guitar Pro audio sync folders (GPA) | OCE offers the score's own beat map, which is timed to the audio |
+| GoPlayAlong sync files (.gpa) that come with a score | OCE asks whether to use the sync's beat map, which is timed to the song audio, or keep the existing one |
 | FeedBack loose song folders | Flat XML/audio/art folders, and folders OCE wrote (read back in full from their editable master) |
 | Rocksmith+ song folders | `Official_*.xml` charts (guitar, bass and keyboard), `metadata.json`, lyrics and `audio.wem` (needs vgmstream to play). Opened through **Open song folder** |
 | Rocksmith+ Workshop projects (`.rsw`) | **Read-only**: notes, chords, techniques, tempo, sections and phrases come in as a new project. OCE cannot write `.rsw` files |
@@ -45,17 +45,21 @@ Wwise `.wem` through vgmstream. The original audio bytes are always kept.
 
 ## Timing options for Import arrangements
 
-When adding tracks to a song that already has a beat map, choose how they line up:
+When adding tracks to a song that already has a beat map, choose how they line up. The
+dialog shows what the selected option does, under the Timing list.
 
-| Option | Use it when |
-|---|---|
-| Use this score's tempo map for the song | The song has no real beat map yet. This replaces the map |
-| Align source beat positions to current beat map | Your beat map already matches the audio; the score's bars and beats are placed onto it |
-| Keep source timing in seconds | The source is already timed to this exact audio |
-| Auto-align to the song audio: beat-tracker ensemble | Needs the optional local tools. About 1-2 minutes |
-| Auto-align to the song audio: sync engine | Needs the optional local tools. About 30 seconds |
+![Import arrangements: the Timing choice with its explanation, and the start time](images/import-dialog.png)
 
-You can also shift the incoming material by a time offset. With the optional tools
+| Option | What it does | Use it when |
+|---|---|---|
+| Keep source timing in seconds | Notes keep their position relative to the start of the file. The song's beat map is unchanged | The source is already timed to this exact audio |
+| Align source beat positions to current beat map | Each note goes to the same bar and beat in your song as in the file. The song's beat map is unchanged | Your beat map already matches the audio |
+| Use this score's beat map for the song | Replaces the song's beat map with the file's. Notes already in the song keep their times | The song has no real beat map yet (the default when the song has no notes) |
+| Auto-align to the song audio: beat-tracker ensemble | Slower tool that aligns the score to the audio, then replaces the beat map with the result | You have the optional local tools. About 1-2 minutes; check the result |
+| Auto-align to the song audio: sync engine | Faster but less accurate version of the above | You have the optional local tools. About 30 seconds; check the result carefully |
+
+**Place source start at (seconds)** shifts everything imported by that many seconds,
+including a replaced beat map. It starts at 0. With the optional tools
 installed, an import can also add **ML suggestion** versions of each part (anchors,
 fingering, techniques, piano hands) to compare against the original part. Every
 auto-alignment reports its own confidence; listen through the result.
@@ -64,8 +68,37 @@ Guitar Pro often puts one guitarist's acoustic, rhythm, solo and effect sections
 separate tracks. After importing, **Arrangement > Combine arrangements…** turns them into
 one chart with tone changes; see [Managing arrangements](Arrangements#combine).
 
-If a project was imported before its beat map was right, **Tempo > Restore score tempo
-map** puts the score's own map back.
+If a project was imported before its beat map was right, **Tempo > Restore score beat
+map** puts the score's own beat map back.
+
+## The beat map (Tempo menu)
+
+The beat map is the list of beat markers lined up with the song audio. Everything in the
+chart is placed on it. The **Tempo** view shows it over the waveform; hover over a Tempo
+menu item to see what it does.
+
+![The Tempo menu](images/tempo-menu.png)
+
+| Menu item | What it does |
+|---|---|
+| Beat map | Switches to the Tempo view |
+| Tap tempo | After 3 taps, sets the whole song to one constant tempo from the first beat |
+| Import beat map… | Takes only the beat map from another file: a GoPlayAlong .xml, a .json list of beats, or any song file OCE opens. Right-click the Tempo button for the same thing (**Import beat map from file**) |
+| Restore score beat map | Guitar Pro imports only: puts the score's own beat map back, if it fits the notes better |
+| Auto generate beat map… | Analyses the audio and shows a suggested beat map in green. Nothing changes until **Accept suggested map** |
+| Align beats to transients | Nudges every beat marker to the nearest attack in the audio, within 0.12 s |
+| Fit map to audio | Spreads all beats evenly so the last one lands at the end of the audio. Discards the previous beat map |
+| Shift beat map… | Slides the beat map and everything on it earlier or later |
+| Constant BPM… | Sets the whole song to one tempo |
+| Tempo ramp… | Speeds up or slows down smoothly between two beats |
+| Time signature… | Changes the bar grouping from the beat at the cursor |
+| Add beat at cursor / Remove current beat | Adds or removes one beat marker |
+
+**Move notes with beats** (a checkbox in the Tempo view) decides whether notes follow
+most of these changes. Leave it off when you are lining the beat map up with the audio
+and the notes are already in the right place in time; turn it on to keep notes on the
+same bar and beat while you change the tempo. **Accept suggested map**, **Add beat** and
+**Remove beat** never move notes; a GoPlayAlong beat map always does.
 
 ## Opening from FeedBack
 
