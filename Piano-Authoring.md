@@ -77,6 +77,10 @@ arrow keys and the length buttons make simple edits there. The key signature is 
 from the notes and falls back to C when there are fewer than 16. It is a viewing and
 quick-edit aid, not a full notation editor.
 
+Rests fill the gaps between notes; the **𝄽 Rests** button hides them. Flute, strings,
+winds and other single-line parts get their own clef instead of the grand staff; see
+[Flute, strings, winds and other pitched parts](Other-Pitched-Instruments).
+
 ![The stave panel for a piano part](images/stave-piano.png)
 
 ## Where it can go

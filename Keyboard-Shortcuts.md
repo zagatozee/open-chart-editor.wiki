@@ -22,6 +22,7 @@ also work in the Tones and Vocals views.
 | Ctrl+M | Mixer panel |
 | Ctrl+B | Errors panel (Error Finder) |
 | Ctrl+K | Scratch track |
+| Ctrl+J | Show or hide the lower panel (Mixer / Stave / History / Scratch / Errors) |
 | F10 | Menu bar; then arrows, Home/End, letters, Enter and Escape |
 
 ## Playback
@@ -126,6 +127,8 @@ frets below the capo are not available.
 | Shift+Up / Down | Up / down an octave |
 | Delete | Delete the selection |
 | Escape | Leave add mode |
+
+The **𝄽 Rests** button in the stave toolbar shows or hides rests.
 
 ## Lyrics tab
 

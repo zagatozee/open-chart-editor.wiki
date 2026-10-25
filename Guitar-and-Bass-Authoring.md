@@ -65,6 +65,29 @@ The Rocksmith 2014 XML export always writes physical frets.
   - **Repair anchor coverage**, which proposes missing hand positions (anchors) for the
     current difficulty.
 
+## Chord strip
+
+Below the strings, the **chord strip** shows a chord diagram for every hand shape, and
+for every chord that is not inside a hand shape:
+
+- each block lasts as long as the shape is held;
+- the header names the chord and the frets it spans ("fret 1–3 · 3 frets wide");
+- the diagram is drawn like the tab: strings across in their colours, frets left to
+  right, with the spanned frets shaded, open strings as rings and muted strings as ×.
+
+![The chord strip under the strings](images/chord-strip.png)
+
+Click a block to select its hand shape or chord. In the label column:
+
+- **Chords ▾** folds the strip to a thin row of names (click again to open it);
+- **⇡ / ⇣** moves it above or below the strings.
+
+**View > Show / hide chord strip** and **View > Chord strip above / below strings** do the
+same. Seven- and eight-string charts get a taller diagram. The strip is hidden while
+[several arrangements are shown together](Several-Arrangements-Together).
+
+![The chord strip moved above the strings](images/chord-strip-above.png)
+
 ## Phrases, sections and difficulty
 
 - **Ctrl+P** adds a phrase and **Alt+S** a section.

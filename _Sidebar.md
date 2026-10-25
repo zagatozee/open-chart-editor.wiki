@@ -9,7 +9,9 @@
 - [5/6-string bass, 7/8-string guitar](Extended-Range-Authoring)
 - [Piano](Piano-Authoring)
 - [Drums](Drum-Charting)
+- [Flute, strings, winds and other pitched parts](Other-Pitched-Instruments)
 - [Lyrics](Lyrics)
+- [Several arrangements together](Several-Arrangements-Together)
 
 **Files**
 - [Importing](Importing)

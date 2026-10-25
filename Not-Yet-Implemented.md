@@ -34,6 +34,10 @@ Not implemented:
   presets at `at5/max/<tone name>.at5p` (or `at5/free/`) beside the chart.
   FeedBack's AmpliTube 5 plugin finds them by tone name. The Tone3000 plugin can also
   find matches from the Rocksmith-style gear data at play time.
+- **Suggesting a matching preset for an R+ tone.** Rocksmith+ song folders now open
+  with each chart's tone and its full gear (amp, cabinet, pedals, knob settings). The
+  next step, planned, is to suggest a plausible AmpliTube 5 preset or Tone3000 gear
+  list from that gear and the tone's name.
 - **Hearing real Rocksmith 2014 tones in the editor.** The game renders tones through a
   proprietary audio engine, so exact replication is unlikely. This is a long-term wish,
   not a plan.
@@ -67,8 +71,7 @@ come:
 | **In-game proof** | No export has been tested in Rocksmith 2014 or Rocksmith+. Review DLC Builder builds before sharing |
 | **Keys chord panel** | Piano chords are named by pitch, but there is no piano-specific chord panel (voicings without frets) yet |
 | **Lyrics over the chart** | Lyrics are synced in the [Lyrics](Lyrics) tab; there is no toggle to show them over the Tab view's roll or highway yet |
-| **Standard notation** | The stave view is a viewer with simple editing; there is no full notation editor. Editing a keys part that has a notation file detaches that notation (OCE asks first); regenerating the notation from the edited chart is planned |
-| **Bottom panel** | The Mixer / Stave / History / Scratch / Errors panel can be resized but not hidden. A hide/show toggle is a required addition |
+| **Standard notation** | The stave view is a viewer with simple editing; there is no full notation editor. Rests are drawn from the gaps between notes, not stored; tuplets, ties and dynamics are not drawn. Editing a keys part that has a notation file detaches that notation (OCE asks first); regenerating the notation from the edited chart is planned |
 | **Combining arrangements** | Works on single-level charts only (combine, then generate levels). Tone change placement is a fixed rule; anchors come from each part and may need Repair anchor coverage. Overlap bands are not drawn in the bottom-keyboard piano/drum view |
 | **Difficulty generation** | OCE's own thinning method, not the game's algorithm. Review generated levels |
 | **Auto alignment at import** | Heuristic, with a confidence score. Expect to correct the beat map by ear |
