@@ -14,7 +14,8 @@ finished release.
 
 - **Edit charts** on a timeline that follows a beat map you align to the song audio.
   Guitar and bass use a tab highway, piano and drums use a piano roll / drum grid, and
-  every part can also be viewed on a standard-notation stave.
+  every part can also be viewed on a standard-notation stave. Lyrics are synced in their
+  own tab by tapping the Space bar along with the song.
 - **Import** from Guitar Pro, MIDI, MusicXML, FeedPak, Rocksmith 2014 XML,
   Rocksmith+ song folders and more. See [Importing](Importing).
 - **Save and export** to FeedBack (FeedPak or loose song folder), a DLC Builder
@@ -31,6 +32,7 @@ finished release.
 - [Extended-range authoring: 5/6-string bass, 7/8-string guitar](Extended-Range-Authoring)
 - [Piano authoring](Piano-Authoring)
 - [Drum charting](Drum-Charting)
+- [Lyrics: sheet, syllables and tap timing](Lyrics)
 - [Importing: what to expect](Importing)
 - [Saving and exporting: what to expect](Saving-and-Exporting)
 - [What isn't implemented yet](Not-Yet-Implemented)

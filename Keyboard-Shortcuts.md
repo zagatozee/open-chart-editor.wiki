@@ -28,7 +28,7 @@ also work in the Tones and Vocals views.
 
 | Keys | Action |
 |---|---|
-| Space | Play / pause |
+| Space | Play / pause (in the Lyrics tab's Tap timing mode, Space taps instead) |
 | L | Loop on / off (drag the measure ruler to set the loop) |
 | J / K | Slower / faster preview, 5% steps, 25-200% |
 | Home / End | Song start / end |
@@ -127,7 +127,18 @@ frets below the capo are not available.
 | Delete | Delete the selection |
 | Escape | Leave add mode |
 
-## Vocals view
+## Lyrics tab
+
+In **Playback check** mode, Space plays and pauses as usual. In **Tap timing** mode:
+
+| Keys | Action |
+|---|---|
+| Space (first press) | Start a tap pass (playback starts after the lead-in) |
+| Hold Space | Mark a syllable: press at its start, release at its end |
+| Backspace | Undo the last tap and rewind 2 seconds |
+| Enter / Escape | Stop the tap pass |
+
+On the syllable timeline and table:
 
 | Keys | Action |
 |---|---|
@@ -135,6 +146,8 @@ frets below the capo are not available.
 | Ctrl+A / C / X / V, Delete | Select all, copy, cut, paste, delete syllables |
 | Alt+Left / Right | Nudge the selected syllables |
 | Tab / Shift+Tab | Next / previous field in the lyric table |
+
+See [Lyrics](Lyrics) for the full workflow.
 
 ## Tones view
 

@@ -1,0 +1,93 @@
+# Lyrics
+
+The **Lyrics** tab (beside Tab, Tempo and Tones) is where you write lyrics and sync them to
+the song. Lyrics can be in any language or script.
+
+## The lyric sheet
+
+Type or paste the lyrics into the sheet:
+
+- one sung line per line of text (blank lines are ignored);
+- words separated by spaces;
+- a hyphen between syllables that are sung separately: `morn-ing`, `a-gain`.
+
+Then press **Apply text**.
+
+- Syllables that are already timed keep their timing and take the sheet's text, in
+  order.
+- Extra syllables wait to be tapped. The counter shows "Timed X of Y syllables" and the
+  next one to tap.
+- If the sheet has fewer syllables than are already timed, OCE asks before removing the
+  extra timed ones.
+
+Changing the number of syllables early in the sheet shifts the text of every timed
+syllable after it. Fix the sheet before you tap, or re-tap from the change.
+
+Lines are saved with the usual lyric markers: a syllable that continues a word ends in
+`-`, and the last syllable of a line ends in `+`. FeedBack's highways, FeedPak and Rocksmith
+vocal XML all read these.
+
+### Suggest syllables (English)
+
+**Suggest syllables** proposes splits for English words (`morning` → `morn-ing`) and lists
+them. **Accept** puts them in the sheet for you to check and edit before Apply text;
+**Dismiss** leaves the sheet as it was.
+
+- Words you have already hyphenated are left alone.
+- Words with accents or in other scripts are never changed.
+- The suggestion is rule-based, so check it. A non-English word written in plain a–z
+  letters can get an English-style suggestion; dismiss it or fix it by hand.
+
+## Two modes for the Space bar
+
+| Mode | Space does |
+|---|---|
+| **Playback check** | Play / pause, as everywhere else. The karaoke line follows the audio so you can check the timing |
+| **Tap timing** | Starts a tap pass, then marks syllables |
+
+## Tapping the timing
+
+1. Choose **Tap timing**.
+2. Choose **to the end** or **one line**, a **lead-in** (seconds of song before the first
+   syllable, default 2) and, if you tap late, a **tap latency** to subtract.
+3. Press **Space** (or **Start tapping**). Playback starts the lead-in before the first
+   syllable to tap. That is the selected syllable, or the first untimed one.
+4. **Hold Space** while each syllable is sung: press when it starts, release when it ends.
+   A quick tap gets its length from the next tap.
+5. **Backspace** undoes the last tap and rewinds 2 seconds. Presses during that replay
+   that would land before the previous tap are ignored.
+6. **Enter** or **Escape** stops. A one-line pass stops by itself at the end of the line.
+
+The whole pass is saved as **one undo step**. If you re-tap syllables in the middle of
+the song, later syllables that would now start too early are moved just after them, so
+the lyric order never changes. OCE tells you how many moved.
+
+Playback speed (J / K) works while tapping; times are always song time.
+
+## Fixing the timing
+
+The lower half of the tab is the syllable timeline and table:
+
+- Drag syllables to move them and drag the right edge to change the length.
+- **Alt+Left / Right** nudge the selection.
+- **Select line** selects the whole line around the selected syllable, so you can nudge or
+  drag the line together.
+- **Snap starts to onsets** moves the selected syllables' starts to the nearest detected
+  attack in the audio (within 0.15 s), keeping their ends. Onsets come from the mixed song,
+  so they also catch drums; check the result.
+- The table edits time, length, optional MIDI pitch and text exactly.
+
+## Saving
+
+| Target | Lyrics |
+|---|---|
+| Editable JSON | Everything, including syllables not yet tapped |
+| FeedPak | Timed lyrics and pitch; untimed syllables in an editor file OCE reads back |
+| DLC Builder project / vocal XML | Timed lyrics. Rocksmith 2014 limits each syllable to 47 bytes of UTF-8 (the Error Finder checks this) |
+
+Untimed syllables only exist in OCE. Other players see only the timed ones.
+
+## What's next
+
+See [What isn't implemented yet](Not-Yet-Implemented#lyrics): automatic alignment as a
+starting point, lyrics from scores, and pitch suggestions are planned.

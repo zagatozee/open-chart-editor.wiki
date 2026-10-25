@@ -8,6 +8,7 @@
 - [5/6-string bass, 7/8-string guitar](Extended-Range-Authoring)
 - [Piano](Piano-Authoring)
 - [Drums](Drum-Charting)
+- [Lyrics](Lyrics)
 
 **Files**
 - [Importing](Importing)

@@ -38,6 +38,21 @@ Not implemented:
   proprietary audio engine, so exact replication is unlikely. This is a long-term wish,
   not a plan.
 
+## Lyrics
+
+Manual syncing works now: a lyric sheet in any script, optional English syllable
+suggestions, Space-bar tap timing and a karaoke check line (see [Lyrics](Lyrics)). Still to
+come:
+
+- **Automatic alignment** as a starting point to correct by hand: timing a pasted lyric
+  sheet to the vocal automatically, optional and offline.
+- **Lyrics from scores**: MusicXML and Guitar Pro lyrics attached to a melody line, and
+  timing and pitch taken from a MIDI or score vocal melody.
+- **Pitch suggestions** from the voice, offered per line with a confidence score.
+- **A voice-only waveform** in the Lyrics tab, and long-line warnings in the Error Finder
+  (the tab shows a count for now).
+- The English syllable suggestion is rule-based and English only.
+
 ## Deeper work still needed
 
 | Area | Status |
@@ -50,7 +65,7 @@ Not implemented:
 | **Rocksmith+ Workshop `.rsw`** | Read-only. Writing `.rsw` needs the file's checksum, which is not yet understood |
 | **In-game proof** | No export has been tested in Rocksmith 2014 or Rocksmith+. Review DLC Builder builds before sharing |
 | **Keys chord panel** | Piano chords are named by pitch, but there is no piano-specific chord panel (voicings without frets) yet |
-| **Lyrics in the timeline** | Lyrics are edited in the Vocals view; there is no toggle to show them over the roll/highway yet |
+| **Lyrics over the chart** | Lyrics are synced in the [Lyrics](Lyrics) tab; there is no toggle to show them over the Tab view's roll or highway yet |
 | **Standard notation** | The stave view is a viewer with simple editing. Score-only parts imported from MusicXML stay read-only; there is no full notation editor |
 | **Difficulty generation** | OCE's own thinning method, not the game's algorithm. Review generated levels |
 | **Auto alignment at import** | Heuristic, with a confidence score. Expect to correct the beat map by ear |
