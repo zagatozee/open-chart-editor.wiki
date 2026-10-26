@@ -95,6 +95,11 @@ which builds the actual package. OCE does not build packages.
   Other parts stay in the master only.
 - **Settings:** author name, DLC key and cover are set in the dialog and remembered with
   the project.
+- **Song year:** DLC Builder needs one. Save As has a **Song year** field, filled in when
+  the song has a year. If it has none, OCE asks for it before saving (Ctrl+S included) and
+  keeps it in Song details. OCE never makes up a year: imports record one only when the
+  score, the R+ metadata or the audio's tags give one, and the other targets save a song
+  without a year as it is.
 - **Checks:** the stock game's limits are checked first, such as chord and phrase name
   lengths, at most four tones per arrangement, 32 bend points and valid chord shapes.
   FeedBack-only data the game cannot hold is dropped from the XML with a warning.
