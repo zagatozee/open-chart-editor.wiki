@@ -2,6 +2,7 @@
 
 - [Installing and running](Installing-and-Running)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Keyboard profiles: R+ Workshop, EOF, Charter](Keyboard-Profiles)
 
 **Authoring**
 - [Managing arrangements](Arrangements)
