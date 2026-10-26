@@ -1,6 +1,6 @@
 # Keyboard profiles
 
-Edit > **Keyboard shortcuts…** (also under Help) picks one of four keyboard profiles. Each follows the
+Edit > **Keyboard and mouse…** (also under Help) picks one of four keyboard profiles. Each follows the
 shortcuts of an editor you may already know, for every command OCE shares with it:
 
 - **Open Chart Editor:** The editor's own layout, close to R+ Workshop.
@@ -21,6 +21,20 @@ those keys for something else (for example Charter's arrows) takes it over.
 
 ⚠ marks keys a browser tab may keep for itself (for example Ctrl+T); they work in the FeedBack
 desktop app. A blank cell means that editor has no key for the command.
+
+## Mouse
+
+The same dialog picks how the mouse works on the timeline:
+
+- **Open Chart Editor / R+ Workshop** (default): click selects or, with the pencil tool, adds a
+  note; right-click opens a menu; the wheel scrolls; Ctrl+wheel zooms.
+- **EOF:** right-click adds a note (at the snapped time, on the string you click) or removes the
+  note under the pointer; the wheel makes the selected notes' sustain longer or shorter by a
+  grid step; Ctrl+wheel moves them up or down a fret; middle-click selects a note and opens its
+  fret field; left-click only selects. With nothing selected the wheel and Ctrl+wheel scroll and
+  zoom as usual, and Shift+right-click still opens the menu.
+
+Charter's mouse behaviour is not confirmed yet, so there is no Charter mouse model.
 
 This table is generated from the editor's own key lists.
 

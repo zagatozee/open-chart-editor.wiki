@@ -1,8 +1,8 @@
 # Keyboard shortcuts
 
 These are the keys of the **Open Chart Editor** profile. If you are used to R+ Workshop, EOF or
-Charter, switch to that editor's keys under Edit > Keyboard shortcuts…, where you can also change
-any single key. See [Keyboard profiles](Keyboard-Profiles) for every profile side by side.
+Charter, switch to that editor's keys under Edit > Keyboard and mouse…, where you can also change
+any single key and pick the EOF mouse (right-click adds notes, the wheel sets sustain). See [Keyboard profiles](Keyboard-Profiles) for every profile side by side.
 
 On a Mac, use Cmd where this page says Ctrl. **Help > Keyboard and workflow** in the editor
 has a short version of this list.
