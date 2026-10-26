@@ -67,7 +67,7 @@ come:
 | **Extended parts, drums and typed data in loose folders** | Written, but FeedBack needs a host adapter that is not merged yet to play them. Use FeedPak for now |
 | **6-string bass in FeedBack** | FeedBack has conflicting tuning conventions for it; display and grading of the extra range are unverified |
 | **Rocksmith+ output** | New charts are written in Rocksmith+ format and play in FeedBack. Whether Rocksmith+ accepts them (for example, if `metadata.json` needs a new row) is untested |
-| **Rocksmith+ Workshop `.rsw`** | Read-only. The file layout and its checksum are now known, so saving back is possible but not built yet. Not yet confirmed against an R+ server chart: **tap**, **natural harmonic**, **ignore**, **right-hand fingers**, the **hide chord name** setting, **slap/pop** (no flag found yet) and **bass** arrangements (tuning order, Bass/Alt Bass). These open as described but may be wrong; check them in the editor |
+| **Rocksmith+ Workshop `.rsw`** | Read-only. The file layout and its checksum are now known, so saving back is possible but not built yet. Every note technique, including slap and pop, is confirmed against R+ server charts, 50 user projects and a labelled test project, as are hidden chord names and bass arrangements. These open as described but may be wrong; check them in the editor |
 | **In-game proof** | No export has been tested in Rocksmith 2014 or Rocksmith+. Review DLC Builder builds before sharing |
 | **Keys chord panel** | Piano chords are named by pitch, but there is no piano-specific chord panel (voicings without frets) yet |
 | **Lyrics over the chart** | Lyrics are synced in the [Lyrics](Lyrics) tab; there is no toggle to show them over the Tab view's roll or highway yet |

@@ -101,6 +101,7 @@ frets below the capo are not available.
 | T | Tremolo |
 | I | Ignore |
 | Q | Slap / pluck (press again to cycle; which comes first depends on the string) |
+| Shift+S | Slide to the next note on the string, then unpitched slide, then no slide (press again to cycle). A note with no length gets one |
 | B / V | Raise / lower the bend at the cursor by a half step |
 
 ## Mouse
