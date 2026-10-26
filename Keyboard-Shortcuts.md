@@ -123,6 +123,7 @@ frets below the capo are not available.
 | Alt+wheel | Taller / shorter lanes |
 | Drag the measure ruler | Set a loop; drag either end to adjust it |
 | Panel dividers | Drag, or focus and use the arrow keys |
+| Drag the playhead, or the Tab view's waveform strip | Scrub smoothly through the song (the timeline scrolls on at the edges) |
 
 ## Stave panel (View > Stave)
 
