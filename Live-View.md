@@ -20,8 +20,9 @@ the highway with it.
   and **bends** lift it.
 - **Chords** as boxes with their names. Repeated strums inside a hand shape show as an
   outline, as in the game. A chord whose name is hidden shows no name.
-- **Open strings** as a thin glowing line in the string's colour: across the chord's box in a
-  chord, across the fret-hand position on its own.
+- **Open strings** as a thin glowing line in the string's colour, across the fret-hand
+  position. A chord's box covers the fret-hand position too, so its open strings line up with
+  the lit lanes.
 - **Hand shapes** as frames on the board (arpeggios dashed).
 - **The fret-hand position (anchor)**: its lanes are lit on the board and its fret numbers
   are highlighted. The view follows it as it moves.
