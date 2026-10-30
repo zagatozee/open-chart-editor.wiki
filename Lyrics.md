@@ -5,6 +5,22 @@ the song. Lyrics can be in any language or script.
 
 ![The Lyrics tab: Space bar mode, the karaoke line, the lyric sheet and the tap controls](images/lyrics.png)
 
+## Quick import from a native lyrics chart
+
+**Right-click the Lyrics tab button** for **Import lyrics chart…**, which reads a native
+vocal XML chart (for example from a Rocksmith song folder) and replaces the project's
+current lyrics with it.
+
+![Right-clicking the Lyrics tab for the quick-import menu](images/lyrics-import-menu.png)
+
+- Instrument charts, audio and the beat map are all left unchanged — only the lyrics are
+  replaced.
+- If the project already has lyrics, OCE confirms before replacing them and tells you how
+  many syllables each side has.
+- The import is a single undo step.
+- The source XML is retained alongside the imported lyrics, the same as other native
+  imports.
+
 ## The lyric sheet
 
 Type or paste the lyrics into the sheet:

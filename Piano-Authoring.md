@@ -31,6 +31,21 @@ roll.
   fingers, "incomplete chord" labels) do not apply to piano.
 - **Ctrl+L** selects every note of the same pitch.
 
+## Note colours
+
+The **Settings** inspector tab has a **Note colors** preset picker for the piano roll, next
+to hand shading. **Editor (original)** is the editor's own scheme, cycling its eight string
+colours by pitch class. Every other preset — Classic, Emerald, Vivid, Pastel, Ice, Legacy
+and Octaves — matches one of FeedBack's own Keys Highway 3D palettes, so a part looks the
+same in the editor as it will on the player's highway. Octaves colours by octave instead of
+pitch class, with sharps shown half as bright as naturals.
+
+![Note colors set to Vivid: each pitch class gets its own colour from the preset, matching FeedBack's Keys Highway 3D](images/piano-note-colors.png)
+
+Accidentals always use the preset's sharp entry, since the editor has no note spelling to
+tell a sharp from a flat. The choice is remembered between sessions and applies to every
+piano part you view, not just the current one.
+
 ## Recording from a MIDI keyboard
 
 1. **Playback > Connect MIDI** asks your browser for MIDI access. OCE only asks when you

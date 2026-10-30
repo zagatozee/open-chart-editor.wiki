@@ -36,6 +36,7 @@ finished release.
 - [Piano authoring](Piano-Authoring)
 - [Drum charting](Drum-Charting)
 - [Lyrics: sheet, syllables and tap timing](Lyrics)
+- [Spectrum view: notation, waveform and pitch spectrogram together](Spectrum-View)
 - [Importing: what to expect](Importing)
 - [Saving and exporting: what to expect](Saving-and-Exporting)
 - [What isn't implemented yet](Not-Yet-Implemented)

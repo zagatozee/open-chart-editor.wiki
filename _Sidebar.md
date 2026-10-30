@@ -14,6 +14,7 @@
 - [Lyrics](Lyrics)
 - [Several arrangements together](Several-Arrangements-Together)
 - [Live view (highway)](Live-View)
+- [Spectrum view](Spectrum-View)
 
 **Files**
 - [Importing](Importing)
