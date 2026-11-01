@@ -21,6 +21,20 @@ current lyrics with it.
 - The source XML is retained alongside the imported lyrics, the same as other native
   imports.
 
+## Search LRCLIB for existing lyrics
+
+For a song that has no lyrics yet, the Lyrics tab has a **Search LRCLIB** panel that
+looks up [LRCLIB](https://lrclib.net) - a free, crowdsourced lyrics database - by title
+and artist (prefilled from the project's own song details). Pick a result and **Use
+these lyrics** puts its text straight into the lyric sheet, ready for **Apply text**,
+**Suggest syllables** and tap timing like any other pasted lyrics.
+
+- Nothing is written to the project until you press **Apply text** - a search result
+  only fills the sheet.
+- A result with no lyrics (an instrumental) has its button disabled.
+- LRCLIB is "openly accessible" on trust, not copyright-cleared: anything you bring in
+  through it is still your own lyric to clear, the same as typing it in by hand.
+
 ## The lyric sheet
 
 Type or paste the lyrics into the sheet:

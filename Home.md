@@ -19,7 +19,8 @@ finished release.
   every part can also be viewed on a standard-notation stave. Lyrics are synced in their
   own tab by tapping the Space bar along with the song.
 - **Import** from Guitar Pro, MIDI, MusicXML, FeedPak, Rocksmith 2014 XML,
-  Rocksmith+ song folders and more. See [Importing](Importing).
+  Rocksmith+ song folders, Editor on Fire and Charter projects, and more.
+  See [Importing](Importing).
 - **Save and export** to FeedBack (FeedPak or loose song folder), a DLC Builder
   project for Rocksmith 2014, a Rocksmith+ song folder, or the complete editable
   project. See [Saving and exporting](Saving-and-Exporting).

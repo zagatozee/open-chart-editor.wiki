@@ -24,6 +24,11 @@ There are three ways to bring material in:
 - **Set the tuning.** Imports bring the source's tuning where it has one. Check it
   against the recording.
 - **PSARC packages are refused.** OCE does not open game packages.
+- **A song folder's own working junk is skipped automatically.** An EOF or Charter
+  project folder accumulates save backups and old exports over an authoring session
+  that can run well past the import size limit; OCE recognises the folder shape and
+  skips that junk (EOF's loose `.bak`/`.lastsaved`/`.backup`/PSARC files; Charter's own
+  `backups/` subfolder) rather than requiring it be pruned by hand first.
 
 ## Formats
 
@@ -31,7 +36,9 @@ There are three ways to bring material in:
 |---|---|
 | FeedPak (`.feedpak` file or folder) | Every field, including stems, lyrics, tones and unknown files, which are kept as they are |
 | OCE project (`.json`) | Everything. Projects saved before the rename to OCE still open |
-| Rocksmith 2014 arrangement XML and vocal XML | Guitar and bass charts, lyrics. Version 7 files, and the version 8 files that Editor on Fire (EOF) writes. EOF files are kept as EOF wrote them when saved back out. Seven- and eight-string guitar XML is read in the RS7X string order (strings 0-5 are low E to high e, 6 is the low B, 7 the low F#); see [Extended-range authoring](Extended-Range-Authoring) |
+| Rocksmith 2014 arrangement XML and vocal XML | Guitar and bass charts, lyrics. Version 7 files, and the version 8 files that Editor on Fire (EOF) writes. EOF files are kept as EOF wrote them when saved back out. Reads the song's own complete chart (`<transcriptionTrack>`), not a Dynamic Difficulty level - DD is not generated or authored by OCE yet. Seven- and eight-string guitar XML is read in the RS7X string order (strings 0-5 are low E to high e, 6 is the low B, 7 the low F#); see [Extended-range authoring](Extended-Range-Authoring) |
+| Editor on Fire (EOF) project folder (`notes.eof`) | Pro guitar/bass tracks: notes, chords with per-string finger assignments and chord names, fret hand position anchors, tone changes, and techniques (hammer-on/pull-off, pitched and unpitched slides, bends, harmonics, mutes, vibrato, link-next, bass pop/slap). Read directly from the project's own binary file, even when the folder also holds arrangement XML exported earlier - that export can be stale relative to the live EOF project. EOF's other track formats (5-lane legacy, pro keys, vocal, variable-lane legacy/drums) are not yet converted. EOF's secondary "tech notes" layer (alternate fingering variants) is flagged in the Error Finder, not imported |
+| Charter project folder (`.rscp`, any filename) | Notes, chords with named/fingered chord templates, fret hand position anchors with their real stored widths, tone changes, section markers, and the same technique set as EOF above. Read directly from the project's own XML file. Only the current project format (chartFormatVersion 3) is supported; an older file is refused with a clear message rather than being misread |
 | MIDI (format 0 and 1) | Each track/channel becomes a part: channel 10 is drums, everything else piano roll. Program changes pick an approximate guide sound. Format 2 and SMPTE timing are refused |
 | MusicXML (`.musicxml`, `.xml`) and compressed `.mxl` | Part-wise scores with several parts. On tab staves, a slide or glissando to the next note on the same string becomes a slide to that note's fret. Numeric dynamics become velocities; tempo marks affect the beat map. Ornaments and navigation it cannot play are refused or listed. Notation it cannot turn into a chart is kept as a read-only part |
 | Guitar Pro 3-8 (`.gp3` `.gp4` `.gp5` `.gpx` `.gp`) | Needs FeedBack core next to OCE (it uses FeedBack's Guitar Pro converter). Chord shapes are named from their sound. Capo is read from the track or staff. Guitar tracks past fret 24 import as piano-roll parts with a warning. Piano-roll parts are labelled with their instrument (flute, violin, synth…) from the track name or its General MIDI instrument; see [other pitched parts](Other-Pitched-Instruments) |
@@ -42,6 +49,21 @@ There are three ways to bring material in:
 
 Audio: anything your browser plays. Other formats can be previewed through FFmpeg, and
 Wwise `.wem` through vgmstream. The original audio bytes are always kept.
+
+## Import arrangements: merge in, or open as a new project
+
+If the file you pick for **Import arrangements** brings its own ready-to-use audio (a
+FeedPak, an Editor on Fire or Charter project, another `.oce-folder`), the dialog asks
+what you want:
+
+- **Import selected arrangements into the current project** (the default) adds the
+  chosen tracks to the song you have open, keeping its audio, beat map and song
+  details - the original behaviour.
+- **Open the entire file as a new project** replaces the current project outright,
+  audio and all, the same as **File > Open**. OCE asks first if you have unsaved edits.
+
+A source with no audio of its own (a bare arrangement XML, Guitar Pro or MIDI chart)
+only ever merges in, same as before.
 
 ## Timing options for Import arrangements
 
