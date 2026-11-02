@@ -37,8 +37,8 @@ There are three ways to bring material in:
 | FeedPak (`.feedpak` file or folder) | Every field, including stems, lyrics, tones and unknown files, which are kept as they are |
 | OCE project (`.json`) | Everything. Projects saved before the rename to OCE still open |
 | Rocksmith 2014 arrangement XML and vocal XML | Guitar and bass charts, lyrics. Version 7 files, and the version 8 files that Editor on Fire (EOF) writes. EOF files are kept as EOF wrote them when saved back out. Reads the song's own complete chart (`<transcriptionTrack>`), not a Dynamic Difficulty level - DD is not generated or authored by OCE yet. Seven- and eight-string guitar XML is read in the RS7X string order (strings 0-5 are low E to high e, 6 is the low B, 7 the low F#); see [Extended-range authoring](Extended-Range-Authoring) |
-| Editor on Fire (EOF) project folder (`notes.eof`) | Pro guitar/bass tracks: notes, chords with per-string finger assignments and chord names, fret hand position anchors, tone changes, and techniques (hammer-on/pull-off, pitched and unpitched slides, bends, harmonics, mutes, vibrato, link-next, bass pop/slap). Read directly from the project's own binary file, even when the folder also holds arrangement XML exported earlier - that export can be stale relative to the live EOF project. EOF's other track formats (5-lane legacy, pro keys, vocal, variable-lane legacy/drums) are not yet converted. EOF's secondary "tech notes" layer (alternate fingering variants) is flagged in the Error Finder, not imported |
-| Charter project folder (`.rscp`, any filename) | Notes, chords with named/fingered chord templates, fret hand position anchors with their real stored widths, tone changes, section markers, and the same technique set as EOF above. Read directly from the project's own XML file. Only the current project format (chartFormatVersion 3) is supported; an older file is refused with a clear message rather than being misread |
+| Editor on Fire (EOF) project folder (`notes.eof`) | Pro guitar/bass tracks: notes, chords with per-string finger assignments and chord names, fret hand position anchors, tone changes, and techniques (hammer-on/pull-off, pitched and unpitched slides, bends, harmonics, mutes, vibrato, link-next, bass pop/slap). Read directly from the project's own binary file, even when the folder also holds arrangement XML exported earlier - that export can be stale relative to the live EOF project. EOF's other track formats (5-lane legacy, pro keys, vocal, variable-lane legacy/drums) are not yet converted. EOF's secondary "tech notes" layer (alternate fingering variants) is flagged in the Error Finder, not imported. A 5/6-string bass charted on a guitar-shaped track is flagged rather than silently imported as guitar - see below |
+| Charter project folder (`.rscp`, any filename) | Notes, chords with named/fingered chord templates, fret hand position anchors with their real stored widths, tone changes, section markers, and the same technique set as EOF above. Read directly from the project's own XML file. Only the current project format (chartFormatVersion 3) is supported; an older file is refused with a clear message rather than being misread. The same 5/6-string-bass-as-guitar check below also runs on Charter imports |
 | MIDI (format 0 and 1) | Each track/channel becomes a part: channel 10 is drums, everything else piano roll. Program changes pick an approximate guide sound. Format 2 and SMPTE timing are refused |
 | MusicXML (`.musicxml`, `.xml`) and compressed `.mxl` | Part-wise scores with several parts. On tab staves, a slide or glissando to the next note on the same string becomes a slide to that note's fret. Numeric dynamics become velocities; tempo marks affect the beat map. Ornaments and navigation it cannot play are refused or listed. Notation it cannot turn into a chart is kept as a read-only part |
 | Guitar Pro 3-8 (`.gp3` `.gp4` `.gp5` `.gpx` `.gp`) | Needs FeedBack core next to OCE (it uses FeedBack's Guitar Pro converter). Chord shapes are named from their sound. Capo is read from the track or staff. Guitar tracks past fret 24 import as piano-roll parts with a warning. Piano-roll parts are labelled with their instrument (flute, violin, synth…) from the track name or its General MIDI instrument; see [other pitched parts](Other-Pitched-Instruments) |
@@ -49,6 +49,33 @@ There are three ways to bring material in:
 
 Audio: anything your browser plays. Other formats can be previewed through FFmpeg, and
 Wwise `.wem` through vgmstream. The original audio bytes are always kept.
+
+## A 5/6-string bass charted as guitar (EOF/Charter)
+
+EOF has no native 5- or 6-string bass track format, so some charters author one on a
+guitar-shaped fretboard instead, often also halving Rocksmith's pitch-detection
+reference pitch (`TuningPitch` 220 instead of the standard 440 - a trick that plays the
+chart an octave higher than it sounds, so Rocksmith's detector can still track the
+extended low range). Imported as-is, that becomes a 6-string guitar chart with a
+misleadingly deep tuning rather than the bass part it really is.
+
+OCE checks for this on every EOF and Charter import, for a guitar-typed 5- or 6-string
+arrangement (a 4-string part is already classified as bass directly from its string
+count):
+
+- If a Rocksmith Toolkit project sits next to the chart (`.rs2dlc`, or the older
+  `.dlc.xml`), OCE reads its arrangement label and `TuningPitch` for that track - the
+  strongest signal, since it's the author's own record of what the part really is.
+- Otherwise, a guitar-typed track tuned uniformly deep (every string down at least 4
+  semitones, one of them down at least 5) is flagged, unless the project already has a
+  genuine separate bass arrangement - which stops this from firing on ordinary
+  low-tuned guitar/bass pairs that just happen to share a deep tuning.
+
+Either way, the result is a note in the Error Finder naming the arrangement and the
+evidence, not a silent reclassification - re-flag the arrangement as Bass yourself (see
+[Guitar and bass authoring](Guitar-and-Bass-Authoring)) if it agrees with the warning.
+Once it's a Bass arrangement, [Extended-range authoring](Extended-Range-Authoring)
+covers 5/6-string bass layouts and what each export target supports.
 
 ## Import arrangements: merge in, or open as a new project
 
