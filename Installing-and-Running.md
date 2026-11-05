@@ -78,7 +78,7 @@ OCE works without these, but some features need them. Nothing is downloaded for 
 |---|---|
 | [FFmpeg](https://ffmpeg.org/) on the `PATH` | Previewing audio your browser cannot play; making the OGG/WAV stem a FeedPak needs; the MP3 a loose folder needs; the PCM WAV a DLC Builder project needs |
 | [vgmstream](https://vgmstream.org/) (`vgmstream-cli`) | Playing Wwise `.wem` audio, such as Rocksmith+ `audio.wem` |
-| FeedBack core (`lib/`) next to OCE, or `OCE_FEEDBACK_LIB` set to it | Guitar Pro 3-8 import (OCE uses FeedBack's Guitar Pro converter) |
+| FeedBack core (`lib/`) next to OCE, or `OCE_FEEDBACK_LIB` set to it | Guitar Pro 3-8 import and notation-only keys editing, when **running from source**. The standalone and FeedBack-plugin downloads above bundle these converters already, so this is a developer-from-source concern only. |
 | A local gp-to-feedpak checkout (`GP_TO_FEEDPAK`) | Optional auto-alignment of an imported score to the song audio, and ML suggestion versions of parts |
 
 ## Settings that persist
