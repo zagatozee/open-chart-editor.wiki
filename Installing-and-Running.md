@@ -3,6 +3,30 @@
 OCE runs in two ways: as a **FeedBack plugin** (recommended, needed for Playtest) or
 **standalone** in your browser.
 
+## Easiest: download a ready-made copy
+
+No Python, no git, no command line. Go to the
+[Releases page](https://github.com/zagatozee/open-chart-editor/releases) and pick one:
+
+| Download | What it is |
+|---|---|
+| `open-chart-editor-windows-x64-...zip` | Standalone, Windows. Unzip, double-click `open-chart-editor` inside the folder. |
+| `open-chart-editor-macos-arm64-...zip` | Standalone, Apple Silicon Mac. Unzip, double-click `open-chart-editor` inside the folder. |
+| `open-chart-editor-linux-x64-...zip` | Standalone, Linux. Unzip, run `./open-chart-editor` from a terminal in that folder. |
+| `open-chart-editor-feedback-plugin-...zip` | The FeedBack plugin, pre-built. Unzip, move the `open_chart_editor` folder into FeedBack's `plugins` folder, restart FeedBack. |
+
+A standalone download opens the editor in your browser automatically after a few
+seconds. Keep the whole unzipped folder together - the program needs the other files
+next to it. Windows and macOS will warn that the program is unsigned the first time:
+
+- **Windows:** click **More info**, then **Run anyway**.
+- **macOS:** right-click (or Control-click) the program, choose **Open**, then confirm.
+
+If nothing is listed on the Releases page, no one has published a build yet - that
+happens by hand, from the "Standalone builds" workflow in the repository's Actions tab.
+
+Everything below this is for running from source or building it yourself.
+
 ## Which Python?
 
 - **As a FeedBack plugin:** nothing to install. OCE runs on FeedBack's own Python
