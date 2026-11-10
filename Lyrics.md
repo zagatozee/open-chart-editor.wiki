@@ -35,6 +35,47 @@ these lyrics** puts its text straight into the lyric sheet, ready for **Apply te
 - LRCLIB is "openly accessible" on trust, not copyright-cleared: anything you bring in
   through it is still your own lyric to clear, the same as typing it in by hand.
 
+## Import chord chart (experimental)
+
+The Lyrics tab also has an **Import chord chart** panel for bringing in a plain chord
+chart - the "chords on their own line above the lyric line" format used by sites like
+Ultimate Guitar - as a starting draft chord-rhythm arrangement, in the spirit of
+Rocksmith+'s Hum-n-Strum charts (chord shapes strummed on the timeline, not full
+note-for-note tab).
+
+**This is a paste-only workflow.** Copy the chord/lyric text off the page yourself and
+paste it into the box; OCE does not fetch pages or accept a URL. That's a deliberate
+choice, not a missing feature - automatically fetching and parsing a site's page raises
+terms-of-service questions this project isn't taking a position on, so the human stays
+in the loop for that step.
+
+Press **Import as a new chord arrangement** to:
+
+- Add a new rhythm-role guitar arrangement with chord shapes resolved from the names in
+  your paste (major, minor, 7, maj7, m7, sus4 and power chords are resolved to real
+  guitar voicings; dim, aug, sus2, add9 and a few others are recognised but have no
+  shape yet and are listed back to you by name so you can add them by hand).
+- Place each chord by *proportion*, not by beat: a chord's position is spread across the
+  song in rough proportion to where its lyric line sits in the pasted text, against the
+  project's existing beat map (and existing timed lyrics, if any). There is no timing
+  information in a chord chart to begin with, so this is explicitly a rough first guess,
+  not an aligned result.
+- Strum every placed chord with a plain quarter-note down-strum. No real strum pattern
+  exists in the source either, so this is a generic placeholder, not a transcription.
+
+**Manual synchronization afterward is expected, not optional.** Treat the result the
+way you'd treat a quick first pass, not a finished chart:
+
+- Move each chord strum onto the beat it actually belongs to.
+- Add the chord shapes for anything listed as unresolved.
+- Pick real strum patterns where the song calls for something other than quarter notes.
+- Use [Spectrum view](Spectrum-View) alongside the chart to check chord changes line up
+  with what's actually playing in the audio - it's the same tool used to sanity-check any
+  other arrangement's note choices against the backing track, and it applies just as
+  well here.
+
+A chord chart import is one undo step, same as any other change.
+
 ## The lyric sheet
 
 Type or paste the lyrics into the sheet:
