@@ -9,6 +9,10 @@ There are three ways to bring material in:
 
 **Import audio** sets the backing track.
 
+Browsing a large library instead of picking one file at a time? See the
+[Folder browser](Folder-Browser), which tags each song folder by which instruments it
+already has a chart for.
+
 ## General rules
 
 - **The original is kept.** OCE stores the source file's bytes with the project, so a

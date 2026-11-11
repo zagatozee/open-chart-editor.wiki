@@ -26,6 +26,10 @@ finished release.
   project. See [Saving and exporting](Saving-and-Exporting).
 - **Playtest** the arrangement you are editing in FeedBack's own highway, when OCE runs
   as a FeedBack plugin.
+- **Browse a working-folder library** tagged by which instruments each song already has
+  a chart for, and **combine sections from several songs** into one new chart - a full
+  album, or a compilation pulled from specific sections across many songs. See
+  [Folder browser](Folder-Browser) and [Chart Combiner](Chart-Combiner).
 
 ## Pages
 
@@ -37,9 +41,11 @@ finished release.
 - [Piano authoring](Piano-Authoring)
 - [Drum charting](Drum-Charting)
 - [Lyrics: sheet, syllables and tap timing](Lyrics)
+- [Chart Combiner: splice sections from several songs](Chart-Combiner)
 - [Spectrum view: notation, waveform and pitch spectrogram together](Spectrum-View)
 - [Importing: what to expect](Importing)
 - [Saving and exporting: what to expect](Saving-and-Exporting)
+- [Folder browser: a tagged working-folder library](Folder-Browser)
 - [What isn't implemented yet](Not-Yet-Implemented)
 
 ## Licence

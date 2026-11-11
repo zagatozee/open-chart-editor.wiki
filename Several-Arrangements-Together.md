@@ -1,13 +1,17 @@
 # Several arrangements together
 
 Use this view to decide which notes belong on which part. It stacks two or more
-arrangements on one timeline, for example:
+arrangements of the song you already have open, on one timeline, for example:
 
 - lead, rhythm and bass guitar;
 - guitar and bass;
 - guitar and drums;
 - bass and piano;
 - piano and flute.
+
+Looking to build one new chart out of pieces of *other* songs instead - a full album,
+or a compilation of specific sections across many songs? See the
+[Chart Combiner](Chart-Combiner).
 
 ![Lead, rhythm and bass guitar stacked on one timeline](images/split-lead-rhythm-bass.png)
 

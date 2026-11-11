@@ -13,12 +13,14 @@
 - [Flute, strings, winds and other pitched parts](Other-Pitched-Instruments)
 - [Lyrics](Lyrics)
 - [Several arrangements together](Several-Arrangements-Together)
+- [Chart Combiner: splice sections from several songs](Chart-Combiner)
 - [Live view (highway)](Live-View)
 - [Spectrum view](Spectrum-View)
 
 **Files**
 - [Importing](Importing)
 - [Saving and exporting](Saving-and-Exporting)
+- [Folder browser](Folder-Browser)
 
 **Status**
 - [What isn't implemented yet](Not-Yet-Implemented)
